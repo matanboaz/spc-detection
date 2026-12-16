@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spc-detection"
+version = "0.2.0"
+description = "Two Gaussian change detectors with a reproducible demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+spc-detect = "spc_detection.cli:main"
+
+[tool.setuptools]
+packages = ["spc_detection"]
